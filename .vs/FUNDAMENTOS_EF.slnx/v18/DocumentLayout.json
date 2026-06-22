@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_FINAL\\FUNDAMENTOS_EF\\",
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_EF\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{12969922-F733-4411-AB19-6E39D06C78DE}|FUNDAMENTOS_EF.csproj|c:\\users\\usuario\\desktop\\fundamentos_final\\fundamentos_ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{12969922-F733-4411-AB19-6E39D06C78DE}|FUNDAMENTOS_EF.csproj|c:\\users\\usuario\\desktop\\fundamentos_ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{12969922-F733-4411-AB19-6E39D06C78DE}|FUNDAMENTOS_EF.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_FINAL\\FUNDAMENTOS_EF\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_EF\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_FINAL\\FUNDAMENTOS_EF\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\FUNDAMENTOS_EF\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUBAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwHYBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-21T23:39:52.114Z",
               "EditorCaption": ""

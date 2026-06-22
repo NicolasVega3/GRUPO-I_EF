@@ -1,0 +1,6 @@
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\bin\Debug\LibreriaHeladeria.dll
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\bin\Debug\LibreriaHeladeria.pdb
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\obj\Debug\LibreriaHeladeria.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\obj\Debug\LibreriaHeladeria.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\obj\Debug\LibreriaHeladeria.dll
+C:\Users\USUARIO\Desktop\clone\GRUPO-I_EF\LibreriaHeladeria\LibreriaHeladeria\obj\Debug\LibreriaHeladeria.pdb

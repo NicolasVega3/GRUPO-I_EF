@@ -33,6 +33,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="LibreriaHeladeria">
+      <HintPath>..\PRUEBAS PARA FUNDAMENTOS\1era\2daPrueba\LibreriaHeladeria\bin\Debug\LibreriaHeladeria.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />

@@ -1,0 +1,10 @@
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\bin\Debug\FUNDAMENTOS_EF.exe.config
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\bin\Debug\FUNDAMENTOS_EF.exe
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\bin\Debug\FUNDAMENTOS_EF.pdb
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\bin\Debug\LibreriaHeladeria.dll
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\bin\Debug\LibreriaHeladeria.pdb
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\obj\Debug\FUNDAMENTOS_EF.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\obj\Debug\FUNDAMENTOS_EF.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\obj\Debug\FUNDAMEN.6E7F8210.Up2Date
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\obj\Debug\FUNDAMENTOS_EF.exe
+C:\Users\USUARIO\Desktop\FUNDAMENTOS_EF\obj\Debug\FUNDAMENTOS_EF.pdb
